@@ -61,3 +61,13 @@ While the open-source codebase and pre-quantized weights (`Termuxphone/dialects-
 * **Total Word Count:** `3,393` words (Average: `7.71` words/utterance)
 * **Regional & Domain Coverage:** Algerian West (`Algerian West`), El Bayadh (`El Bayadh` / `بوقطب`), Skikda (`skikda`), Eastern Algeria (`الشرق الجزائري`), and traditional Algerian proverbs (`proverbs_nov09`).
 * **Edge Deployment Artifacts:** Includes an `INT8` quantized ONNX model (`92 MB`) optimized for on-device mobile inference alongside `whisper.cpp` (`q5_1`) evaluation baselines (highlighting standard quantization repetition loops on short segments, mitigated via `repeat_penalty` / ONNX INT8 decoding).
+
+---
+
+## AI Agent Skill (Agensi.io)
+
+Try the **Algerian Darja Text Normalizer** skill (Free, zero API keys required) directly with AI agents such as Claude Code, Cursor, Codex CLI, and Gemini CLI:
+
+- **Agensi Creator Page:** https://agensi.io/creators/tawfikatti-atti
+- **What it does:** Normalizes noisy Algerian Arabic (Darja), Arabizi (`2/3/5/7/8/9`), and French-Arabic code-switching into clean Arabic script, MSA/English glosses, and structured JSON.
+- **Built from:** [Sawt-DZ Med](https://github.com/attitawfikatti-alt/Sawt-DZ-Med-APK) (`v1.0.21`) — our pilot-ready, offline-first Android app for medical reception and triage powered by quantized `whisper.cpp` and SQLCipher.
